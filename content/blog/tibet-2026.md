@@ -23,8 +23,8 @@ draft: false
       <tr><th>日期</th><th>路线</th><th>路程</th><th>纯车程</th></tr>
     </thead>
     <tbody>
-      <tr style="--route-color:#34536f"><td><span class="route-swatch"></span>Day 3 · 12.4</td><td>拉萨 → 普莫雍错 → 江孜</td><td>约 338 km</td><td>约 4.6 h</td></tr>
-      <tr style="--route-color:#4d7a7a"><td><span class="route-swatch"></span>Day 4 · 12.5</td><td>江孜 → 冲巴雍错 → 多庆措 → 真桑寺 → 岗巴</td><td>约 283 km</td><td>约 5.1 h</td></tr>
+      <tr style="--route-color:#34536f"><td><span class="route-swatch"></span>Day 3 · 12.4</td><td>拉萨 → 普莫雍错 → 江孜 → 康马</td><td>约 387 km</td><td>约 5.2 h</td></tr>
+      <tr style="--route-color:#4d7a7a"><td><span class="route-swatch"></span>Day 4 · 12.5</td><td>康马 → 冲巴雍错 → 多庆措 → 真桑寺 → 岗巴</td><td>约 235 km</td><td>约 4.5 h</td></tr>
       <tr style="--route-color:#a97c45"><td><span class="route-swatch"></span>Day 5 · 12.6</td><td>岗巴 → 奇林峡 → 定结 → 西林/十万沙丘 → 定结</td><td>约 285 km</td><td>约 5.2 h</td></tr>
       <tr style="--route-color:#8a5a6b"><td><span class="route-swatch"></span>Day 6 · 12.7</td><td>定结 → 宗措/阿玛直米 → 娘宗玛觉 → 岗嘎</td><td>约 398 km</td><td>约 6.5 h</td></tr>
       <tr style="--route-color:#5f7a52"><td><span class="route-swatch"></span>Day 7 · 12.8</td><td>岗嘎 → 佩枯错/希夏邦马 → 扎西宗</td><td>约 396 km</td><td>约 6.7 h</td></tr>
@@ -36,12 +36,34 @@ draft: false
 
 <p class="route-note">路程与纯车程由 OSRM 按当时道路估算，实际会受路况、天气、停留和临时绕行影响。Day 1–2 在拉萨市内，Day 9 前往机场，未计入上表。</p>
 
+<h3 style="text-align:center">住宿</h3>
+<p style="text-align:right"><strong>“八晚，从拉萨到珠峰脚下”</strong></p>
+<p>八晚分别住在拉萨、康马、岗巴、定结、岗嘎和珠峰小镇。12.2–12.3 在拉萨凡莲住两晚；12.4 住康马，第二天去冲巴雍错更近；12.9 回到拉萨住拉萨庄园。</p>
+<div class="route-table-wrap">
+  <table class="route-table stay-table">
+    <thead>
+      <tr><th>日期</th><th>住宿</th><th>单价</th><th>小计</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>12.2–12.3</td><td>拉萨凡莲酒店（2 晚）</td><td>¥550 × 2</td><td>¥1,100</td></tr>
+      <tr><td>12.4</td><td>康马央帕石庄园酒店</td><td>¥260</td><td>¥260</td></tr>
+      <tr><td>12.5</td><td>岗巴县君悦豪庭</td><td>¥200</td><td>¥200</td></tr>
+      <tr><td>12.6</td><td>定结县含舍美素国际酒店</td><td>¥240</td><td>¥240</td></tr>
+      <tr><td>12.7</td><td>岗嘎镇望山酒店</td><td>¥320</td><td>¥320</td></tr>
+      <tr><td>12.8</td><td>珠峰云左星光酒店</td><td>¥260</td><td>¥260</td></tr>
+      <tr><td>12.9</td><td>拉萨庄园</td><td>¥940</td><td>¥940</td></tr>
+      <tr class="total"><td colspan="2">合计（8 晚）</td><td></td><td>¥3,320</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="route-note">12.2–12.8 七晚合计 2,380 元；加 12.9 拉萨庄园 940 元，八晚共 3,320 元。</p>
+
 <h3 style="text-align:center">12月2日：拉萨，休整</h3>
 <p style="text-align:right"><strong>“抵达，适应，什么也不做”</strong></p>
 <div class="day-meta">
   <span>🌞 参考天气：拉萨 -2～8°C，多云</span>
   <span>🛬 拉萨，休整；海拔 3650 m</span>
-  <span>🛏 拉萨</span>
+  <span>🛏 拉萨凡莲酒店 · ¥550</span>
 </div>
 
 <figure class="post-map post-day-map">
@@ -56,7 +78,7 @@ draft: false
 <div class="day-meta">
   <span>🌞 参考天气：拉萨 -1～9°C，阴</span>
   <span>🏮 傍晚 色拉寺燃灯节</span>
-  <span>🛏 拉萨</span>
+  <span>🛏 拉萨凡莲酒店 · ¥550</span>
 </div>
 
 <figure class="post-map post-day-map">
@@ -72,40 +94,40 @@ draft: false
 
 <p>傍晚赶到北郊的色拉寺。12月3日是藏历十月二十五日，也是一年一度的燃灯节，纪念宗喀巴圆寂。天色暗下来后，酥油灯一盏盏亮起，人群和诵经声围在灯前。灯很小，汇在一起却像一片落在人间的星空。一天里，从宫殿到唐卡、藏毯，再到这些酥油灯，我看见的是同一种东西：人们如何用漫长的时间，去完成一件向内的作品。</p>
 
-<h3 style="text-align:center">12月4日：拉萨—普莫雍错—白居寺</h3>
+<h3 style="text-align:center">12月4日：拉萨—普莫雍错—白居寺—康马</h3>
 <p style="text-align:right"><strong>“圣湖，冰，江孜的十万佛塔”</strong></p>
 <div class="day-meta">
   <span>🌞 参考天气：普莫雍错 -10～-1°C，小雪；江孜 -3～8°C</span>
-  <span>🚗 约 338 km · 4.6 h · 最高 5010 m</span>
+  <span>🚗 约 387 km · 5.2 h · 最高 5010 m</span>
   <span>🛣 柏油路为主，普莫雍错湖边有非铺装路段</span>
-  <span>🛏 江孜</span>
+  <span>🛏 康马央帕石庄园酒店 · ¥260</span>
 </div>
 
 <figure class="post-map post-day-map">
-  <iframe src="/maps/tibet-2026.html?day=3" title="Day 3 路线图：拉萨—羊卓雍错—普莫雍错—卡若拉冰川—满拉水库—江孜" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption>沿途：拉萨 → 羊卓雍错 → 普莫雍错 → 卡若拉冰川 → 满拉水库 → 江孜</figcaption>
+  <iframe src="/maps/tibet-2026.html?day=3" title="Day 3 路线图：拉萨—羊卓雍错—普莫雍错—卡若拉冰川—满拉水库—江孜—康马" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：拉萨 → 羊卓雍错 → 普莫雍错 → 卡若拉冰川 → 满拉水库 → 江孜 → 康马</figcaption>
 </figure>
 
 <p>清晨离开拉萨，翻过岗巴拉山，羊卓雍错的蓝在车窗外出现。继续往南，普莫雍错在更高的地方等着。湖面海拔5010米，冬日的大风从水面吹过，岸边几乎没有人。湖的南面是连绵的雪山，天和湖都是冷的颜色，站在湖边，会觉得自己也变轻了。</p>
 
-<p>离开普莫雍错，折回浪卡子，经过卡若拉冰川和满拉水库，傍晚到江孜。白居寺最有名的是十万佛塔（Kumbum），还有它少见的萨迦、噶当、格鲁三派共存的历史。到江孜时天已经暗下来，十万佛塔的塔身在最后的日光里沉静地立着。四面的佛龛、壁画和塑像，把几百年间的风格一层层叠在一起。</p>
+<p>离开普莫雍错，折回浪卡子，经过卡若拉冰川和满拉水库，傍晚到江孜。白居寺最有名的是十万佛塔（Kumbum），还有它少见的萨迦、噶当、格鲁三派共存的历史。到江孜时天已经暗下来，十万佛塔的塔身在最后的日光里沉静地立着。四面的佛龛、壁画和塑像，把几百年间的风格一层层叠在一起。看完白居寺，天已经全黑，再沿日亚公路开约五十公里，到康马住下；第二天的路，从康马开始。</p>
 
-<h3 style="text-align:center">12月5日：江孜—冲巴雍错—多庆措—真桑寺—岗巴</h3>
+<h3 style="text-align:center">12月5日：康马—冲巴雍错—多庆措—真桑寺—岗巴</h3>
 <p style="text-align:right"><strong>“一措再措，悬在崖上的寺，岗巴的星河”</strong></p>
 <div class="day-meta">
   <span>🌞 参考天气：岗巴 -11～6°C，阴</span>
-  <span>🚗 约 283 km · 5.1 h · 最高约 4700 m</span>
+  <span>🚗 约 235 km · 4.5 h · 最高约 4700 m</span>
   <span>🛣 柏油路 + 冲巴雍错湖边搓板路</span>
   <span>🌌 岗巴星河</span>
-  <span>🛏 岗巴</span>
+  <span>🛏 岗巴县君悦豪庭 · ¥200</span>
 </div>
 
 <figure class="post-map post-day-map">
-  <iframe src="/maps/tibet-2026.html?day=4" title="Day 4 路线图：江孜—冲巴雍错—多庆措—真桑寺—岗巴" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption>沿途：江孜 → 冲巴雍错 → 多庆措 → 真桑寺 → 岗巴</figcaption>
+  <iframe src="/maps/tibet-2026.html?day=4" title="Day 4 路线图：康马—冲巴雍错—多庆措—真桑寺—岗巴" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：康马 → 冲巴雍错 → 多庆措 → 真桑寺 → 岗巴</figcaption>
 </figure>
 
-<p>从江孜出发，过康马，去冲巴雍错。它是年楚河的源头，湖水很蓝，通向湖边的一段路却颠得厉害。湖在山脚下铺开，周围安静得只剩下风。</p>
+<p>从康马出发，去冲巴雍错。它是年楚河的源头，湖水很蓝，通向湖边的一段路却颠得厉害。湖在山脚下铺开，周围安静得只剩下风。</p>
 
 <p>往回走，经过多庆措。多庆措和卓木拉日雪山是连在一起的：湖面在近处，神女峰在远处，山体被雪覆盖，线条干净。继续往亚东方向，去真桑寺。真桑寺藏在亚东县堆纳乡古汝村旁的崖壁上，藏语意为“云桥”，民间叫它“悬空寺”。寺院始建于15世纪初，依山而建，红白相间的建筑嵌在峭壁里，像是从石头中长出来的。</p>
 
@@ -118,7 +140,7 @@ draft: false
   <span>🚗 约 285 km · 5.2 h · 最高约 5000 m</span>
   <span>🛣 柏油路 + 奇林峡景区观光车 + 少量碎石路</span>
   <span>🌅 08:44 干城章嘉日出</span>
-  <span>🛏 定结</span>
+  <span>🛏 定结县含舍美素国际酒店 · ¥240</span>
 </div>
 
 <figure class="post-map post-day-map">
@@ -139,7 +161,7 @@ draft: false
   <span>🚗 约 398 km · 6.5 h · 最高约 5400 m</span>
   <span>🛣 柏油路 + 宗措湖土路 + 绒辖山区，部分路段有冰雪</span>
   <span>🌅 08:47 阿玛直米/宗措湖日出</span>
-  <span>🛏 岗嘎</span>
+  <span>🛏 岗嘎镇望山酒店 · ¥320</span>
 </div>
 
 <figure class="post-map post-day-map">
@@ -159,7 +181,7 @@ draft: false
   <span>🌞 参考天气：佩枯错 -9～-2°C，多云；扎西宗 -5～6°C，晴</span>
   <span>🚗 约 396 km · 6.7 h · 最高约 5210 m</span>
   <span>🛣 318/219 柏油路为主，进入珠峰保护区</span>
-  <span>🛏 扎西宗</span>
+  <span>🛏 珠峰云左星光酒店 · ¥260</span>
 </div>
 
 <figure class="post-map post-day-map">
@@ -178,7 +200,7 @@ draft: false
   <span>🚗 约 546 km · 6.5 h · 最高 5210 m</span>
   <span>🛣 珠峰路 108 道拐 + 318</span>
   <span>🌅 08:52 加乌拉山口日出</span>
-  <span>🛏 拉萨</span>
+  <span>🛏 拉萨庄园 · ¥940</span>
 </div>
 
 <figure class="post-map post-day-map">
