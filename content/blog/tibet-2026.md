@@ -41,7 +41,6 @@ draft: false
 <div class="day-meta">
   <span>🌞 参考天气：拉萨 -2～8°C，多云</span>
   <span>🛬 拉萨，休整；海拔 3650 m</span>
-  <span>🛣 市内，无长途驾驶</span>
   <span>🛏 拉萨</span>
 </div>
 
@@ -51,8 +50,6 @@ draft: false
 <p style="text-align:right"><strong>“布达拉宫 — 唐卡艺术博物馆 — 喀瓦坚藏毯 — 色拉寺”</strong></p>
 <div class="day-meta">
   <span>🌞 参考天气：拉萨 -1～9°C，阴</span>
-  <span>🚶 市内步行</span>
-  <span>🛣 市内</span>
   <span>🏮 傍晚 色拉寺燃灯节</span>
   <span>🛏 拉萨</span>
 </div>
@@ -158,7 +155,6 @@ draft: false
 <div class="day-meta">
   <span>🌞 参考天气：拉萨 -4～10°C，阴</span>
   <span>🚗 拉萨—贡嘎机场</span>
-  <span>🛣 市区 / 机场</span>
   <span>✈ 返程</span>
 </div>
 
