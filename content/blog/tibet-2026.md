@@ -15,7 +15,7 @@ draft: false
 <p>把九天的移动连起来，是一个从拉萨向西、再沿318折回的大环线。全程约2,250公里，纯车程约35小时；下面的数字只算城市之间的驾驶，不含停留、绕行和市内交通。</p>
 <figure class="post-map post-route-map">
   <iframe src="/maps/tibet-2026.html" title="西藏行纪路线地图" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption>彩色路线与下方行程表对应；虚线为12月9日返回拉萨。拖动、缩放地图，点击路线或地点可以查看每天的行程。底图 © OpenStreetMap contributors，路线由 OSRM 估算。<a href="/maps/tibet-2026.html" target="_blank" rel="noreferrer">单独打开地图</a></figcaption>
+  <figcaption>彩色路线按 Day 3–8 标注；虚线为 Day 8（12.9）返回拉萨。Day 1–2 在拉萨市内，Day 9 前往机场，每天各有路线图。拖动、缩放地图，点击路线或地点可以查看行程。底图 © OpenStreetMap contributors，路线由 OSRM 估算。<a href="/maps/tibet-2026.html" target="_blank" rel="noreferrer">单独打开地图</a></figcaption>
 </figure>
 <div class="route-table-wrap">
   <table class="route-table">
@@ -23,18 +23,18 @@ draft: false
       <tr><th>日期</th><th>路线</th><th>路程</th><th>纯车程</th></tr>
     </thead>
     <tbody>
-      <tr style="--route-color:#34536f"><td><span class="route-swatch"></span>12.4</td><td>拉萨 → 普莫雍错 → 江孜</td><td>约 338 km</td><td>约 4.6 h</td></tr>
-      <tr style="--route-color:#4d7a7a"><td><span class="route-swatch"></span>12.5</td><td>江孜 → 冲巴雍错 → 多庆措 → 真桑寺 → 岗巴</td><td>约 283 km</td><td>约 5.1 h</td></tr>
-      <tr style="--route-color:#a97c45"><td><span class="route-swatch"></span>12.6</td><td>岗巴 → 奇林峡 → 定结 → 西林/十万沙丘 → 定结</td><td>约 285 km</td><td>约 5.2 h</td></tr>
-      <tr style="--route-color:#8a5a6b"><td><span class="route-swatch"></span>12.7</td><td>定结 → 宗措/阿玛直米 → 娘宗玛觉 → 岗嘎</td><td>约 398 km</td><td>约 6.5 h</td></tr>
-      <tr style="--route-color:#5f7a52"><td><span class="route-swatch"></span>12.8</td><td>岗嘎 → 佩枯错/希夏邦马 → 扎西宗</td><td>约 396 km</td><td>约 6.7 h</td></tr>
-      <tr style="--route-color:#6b6f96"><td><span class="route-swatch"></span>12.9</td><td>扎西宗 → 加乌拉山口 → 拉萨</td><td>约 546 km</td><td>约 6.5 h</td></tr>
+      <tr style="--route-color:#34536f"><td><span class="route-swatch"></span>Day 3 · 12.4</td><td>拉萨 → 普莫雍错 → 江孜</td><td>约 338 km</td><td>约 4.6 h</td></tr>
+      <tr style="--route-color:#4d7a7a"><td><span class="route-swatch"></span>Day 4 · 12.5</td><td>江孜 → 冲巴雍错 → 多庆措 → 真桑寺 → 岗巴</td><td>约 283 km</td><td>约 5.1 h</td></tr>
+      <tr style="--route-color:#a97c45"><td><span class="route-swatch"></span>Day 5 · 12.6</td><td>岗巴 → 奇林峡 → 定结 → 西林/十万沙丘 → 定结</td><td>约 285 km</td><td>约 5.2 h</td></tr>
+      <tr style="--route-color:#8a5a6b"><td><span class="route-swatch"></span>Day 6 · 12.7</td><td>定结 → 宗措/阿玛直米 → 娘宗玛觉 → 岗嘎</td><td>约 398 km</td><td>约 6.5 h</td></tr>
+      <tr style="--route-color:#5f7a52"><td><span class="route-swatch"></span>Day 7 · 12.8</td><td>岗嘎 → 佩枯错/希夏邦马 → 扎西宗</td><td>约 396 km</td><td>约 6.7 h</td></tr>
+      <tr style="--route-color:#6b6f96"><td><span class="route-swatch"></span>Day 8 · 12.9</td><td>扎西宗 → 加乌拉山口 → 拉萨</td><td>约 546 km</td><td>约 6.5 h</td></tr>
       <tr class="total"><td colspan="2">合计（12.4–12.9）</td><td>约 2,250 km</td><td>约 35 h</td></tr>
     </tbody>
   </table>
 </div>
 
-<p class="route-note">路程与纯车程由 OSRM 按当时道路估算，实际会受路况、天气、停留和临时绕行影响。12.2–12.3 在拉萨市内，12.10 前往机场，未计入上表。</p>
+<p class="route-note">路程与纯车程由 OSRM 按当时道路估算，实际会受路况、天气、停留和临时绕行影响。Day 1–2 在拉萨市内，Day 9 前往机场，未计入上表。</p>
 
 <h3 style="text-align:center">12月2日：拉萨，休整</h3>
 <p style="text-align:right"><strong>“抵达，适应，什么也不做”</strong></p>
@@ -43,6 +43,11 @@ draft: false
   <span>🛬 拉萨，休整；海拔 3650 m</span>
   <span>🛏 拉萨</span>
 </div>
+
+<figure class="post-map post-day-map">
+  <iframe src="/maps/tibet-2026.html?day=1" title="Day 1 路线图：拉萨，休整" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：拉萨，休整</figcaption>
+</figure>
 
 <p>到拉萨的第一天，什么也不安排。海拔3650米，身体需要一点时间认识这个高度。我把行李放下，在住处附近慢慢走了一圈，让呼吸和脚步都慢下来。冬日的拉萨天黑得早，街上的行人不多，远处的布达拉宫在暮色里只剩一个沉静的轮廓。旅行从停下来开始，这大概是高原教给我的第一件事。</p>
 
@@ -53,6 +58,11 @@ draft: false
   <span>🏮 傍晚 色拉寺燃灯节</span>
   <span>🛏 拉萨</span>
 </div>
+
+<figure class="post-map post-day-map">
+  <iframe src="/maps/tibet-2026.html?day=2" title="Day 2 路线图：布达拉宫—唐卡艺术博物馆—喀瓦坚藏毯—色拉寺" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：布达拉宫 → 唐卡艺术博物馆 → 喀瓦坚藏毯厂 → 色拉寺</figcaption>
+</figure>
 
 <p>上午去布达拉宫。从山脚往上，台阶一级一级把海拔抬起来，白宫与红宫在头顶展开。站在高处回望，拉萨城铺在河谷里，远处的山很淡。殿内不许拍照，反而让人更专注地看那些壁画、佛像和经卷，看光线从高窗落下来，照在几百年的时间上。</p>
 
@@ -71,6 +81,11 @@ draft: false
   <span>🛏 江孜</span>
 </div>
 
+<figure class="post-map post-day-map">
+  <iframe src="/maps/tibet-2026.html?day=3" title="Day 3 路线图：拉萨—羊卓雍错—普莫雍错—卡若拉冰川—满拉水库—江孜" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：拉萨 → 羊卓雍错 → 普莫雍错 → 卡若拉冰川 → 满拉水库 → 江孜</figcaption>
+</figure>
+
 <p>清晨离开拉萨，翻过岗巴拉山，羊卓雍错的蓝在车窗外出现。继续往南，普莫雍错在更高的地方等着。湖面海拔5010米，冬日的大风从水面吹过，岸边几乎没有人。湖的南面是连绵的雪山，天和湖都是冷的颜色，站在湖边，会觉得自己也变轻了。</p>
 
 <p>离开普莫雍错，折回浪卡子，经过卡若拉冰川和满拉水库，傍晚到江孜。白居寺最有名的是十万佛塔（Kumbum），还有它少见的萨迦、噶当、格鲁三派共存的历史。到江孜时天已经暗下来，十万佛塔的塔身在最后的日光里沉静地立着。四面的佛龛、壁画和塑像，把几百年间的风格一层层叠在一起。</p>
@@ -84,6 +99,11 @@ draft: false
   <span>🌌 岗巴星河</span>
   <span>🛏 岗巴</span>
 </div>
+
+<figure class="post-map post-day-map">
+  <iframe src="/maps/tibet-2026.html?day=4" title="Day 4 路线图：江孜—冲巴雍错—多庆措—真桑寺—岗巴" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：江孜 → 冲巴雍错 → 多庆措 → 真桑寺 → 岗巴</figcaption>
+</figure>
 
 <p>从江孜出发，过康马，去冲巴雍错。它是年楚河的源头，湖水很蓝，通向湖边的一段路却颠得厉害。湖在山脚下铺开，周围安静得只剩下风。</p>
 
@@ -101,6 +121,11 @@ draft: false
   <span>🛏 定结</span>
 </div>
 
+<figure class="post-map post-day-map">
+  <iframe src="/maps/tibet-2026.html?day=5" title="Day 5 路线图：岗巴—奇林峡—定结—西林观景台/十万沙丘—定结" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：岗巴 → 奇林峡 → 定结 → 西林观景台/十万沙丘 → 定结</figcaption>
+</figure>
+
 <p>天还没亮就起床，去县城南边的观景台等干城章嘉。干城章嘉海拔8586米，是世界第三高峰，也是8000米级雪山中最靠东的一座。日出前，天空是深蓝色，雪山的轮廓还很冷；太阳从地平线出来时，最先被点亮的是峰顶。金橙色的光顺着山脊往下淌，云也变成粉色，再过一会儿，山又回到白色。</p>
 
 <p>太阳升高后往西走，到奇林峡。奇林峡在定结县琼孜乡牧村，也叫牧村大峡谷，是冰川雪水切割出来的喀斯特地貌。峡谷深约200米，长约15公里，站在栈道上往下看，谷壁像被一把巨大的刀劈开，怪石林立。景区需要换乘观光车，进入核心区后反而安静，只剩风从谷底往上灌。</p>
@@ -117,6 +142,11 @@ draft: false
   <span>🛏 岗嘎</span>
 </div>
 
+<figure class="post-map post-day-map">
+  <iframe src="/maps/tibet-2026.html?day=6" title="Day 6 路线图：定结—宗措湖/阿玛直米—娘宗玛觉—岗嘎" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：定结 → 宗措湖/阿玛直米 → 娘宗玛觉 → 岗嘎</figcaption>
+</figure>
+
 <p>天不亮从定结出发，去萨尔乡的宗措湖。阿玛直米雪山海拔6669米，是喜马拉雅少见的南北走向雪山，主峰呈三棱锥状，像一枚立着的利刃。宗措湖在雪山脚下，湖面海拔4932米。日出时，金色从峰顶向山腰铺开，湖面如果恰好冻着，冰会映出一点同样的颜色。这里人少，风大，安静得能听见自己的呼吸。</p>
 
 <p>离开宗措，往绒辖方向去娘宗玛觉冰川。它位于定日县绒辖乡，靠近海拔约5400米的普士拉垭口，附近能看到乔拉藏峰（6666米）。冰川和冰湖在公路下方，要徒步一段才能接近；冬天的雪和冰让路更难走，海拔又高，只能慢慢来。冰川的蓝不是湖水那种蓝，它更暗、更厚，像把很长的冬天压缩在了一起。</p>
@@ -132,6 +162,11 @@ draft: false
   <span>🛏 扎西宗</span>
 </div>
 
+<figure class="post-map post-day-map">
+  <iframe src="/maps/tibet-2026.html?day=7" title="Day 7 路线图：岗嘎—佩枯错/希夏邦马—扎西宗" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：岗嘎 → 佩枯错/希夏邦马 → 扎西宗</figcaption>
+</figure>
+
 <p>从岗嘎沿318向西，去佩枯错和希夏邦马峰。希夏邦马峰海拔8027米，是唯一一座完全位于中国境内的8000米级雪山；佩枯错在它北面，湖水是高原上常见的深蓝和浅蓝之间的一种颜色。雪山、湖水和荒原放在一起，风一吹，湖面就起皱，山的倒影也跟着碎掉。</p>
 
 <p>午后原路返回，过定日，向南进入珠峰保护区，到扎西宗乡。扎西宗海拔约4200米，是进入珠峰景区后的主要落脚点。傍晚到的时候，峡谷里的风已经冷了，街上人不多。住在这里，是为了第二天清晨去加乌拉山口。</p>
@@ -146,6 +181,11 @@ draft: false
   <span>🛏 拉萨</span>
 </div>
 
+<figure class="post-map post-day-map">
+  <iframe src="/maps/tibet-2026.html?day=8" title="Day 8 路线图：扎西宗—加乌拉山口—日喀则—拉萨" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：扎西宗 → 加乌拉山口 → 日喀则 → 拉萨</figcaption>
+</figure>
+
 <p>天不亮从扎西宗出发，沿着珠峰路盘上加乌拉山口。山口海拔约5210米，有著名的108道拐。太阳出来以前，喜马拉雅还是一片沉默的影子；天亮之后，珠峰、洛子峰、马卡鲁、卓奥友、希夏邦马五座8000米级雪山一座接一座被点亮。玛尼堆和经幡在风里响，人的声音退到很远的地方。</p>
 
 <p>日出之后下到定日，沿318经过拉孜、日喀则，返回拉萨。这一天大部分时间都在车上，窗外的山一座座退后。从加乌拉山口到拉萨差不多600公里，天黑后才到。路很长，但心里还留着早上的那座山。</p>
@@ -157,6 +197,11 @@ draft: false
   <span>🚗 拉萨—贡嘎机场</span>
   <span>✈ 返程</span>
 </div>
+
+<figure class="post-map post-day-map">
+  <iframe src="/maps/tibet-2026.html?day=9" title="Day 9 路线图：拉萨—贡嘎机场" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：拉萨 → 贡嘎机场</figcaption>
+</figure>
 
 <p>最后一天没有安排。在拉萨收拾行李，慢慢吃完一顿早饭，然后去贡嘎机场。飞机升空后，河谷和山都缩成地面上的纹理。山还在那里，而我又要回到日常里去了。</p>
 

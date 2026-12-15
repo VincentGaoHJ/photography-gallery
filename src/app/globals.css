@@ -167,6 +167,15 @@
 .article-body figure.post-route-map iframe {
   height: 460px;
 }
+.article-body figure.post-day-map {
+  margin: 1.5em 0 1.9em;
+}
+.article-body figure.post-day-map iframe {
+  height: 380px;
+}
+.article-body figure.post-day-map figcaption {
+  display: none;
+}
 
 /* Route overview table */
 .article-body .route-table-wrap {
@@ -265,6 +274,18 @@
 @media (max-width: 640px) {
   .article-body figure.post-route-map iframe {
     height: 360px;
+  }
+  .article-body figure.post-day-map {
+    margin: 1.2em 0 1.6em;
+  }
+  .article-body figure.post-day-map iframe {
+    height: 322px;
+  }
+  .article-body figure.post-day-map figcaption {
+    display: block;
+    margin-top: 0.55em;
+    font-size: 0.82rem;
+    line-height: 1.6;
   }
   .article-body table.route-table {
     font-size: 0.85rem;
