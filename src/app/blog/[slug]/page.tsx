@@ -27,6 +27,7 @@ export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
   const post = await getPostBySlug(slug);
   if (!post) notFound();
+  const isChinese = /[\u3400-\u9fff]/.test(post.title);
 
   // Migrated posts store pre-cleaned HTML; future posts may be Markdown.
   const isHtml = post.content.trimStart().startsWith("<");
@@ -49,11 +50,14 @@ export default async function BlogPostPage({ params }: Props) {
         {dateLabel} <span className="mx-1.5">—</span> Written By {post.author}
       </p>
 
-      <h1 className="mt-5 font-heading text-5xl font-semibold leading-[1.08] tracking-tight md:text-6xl">
+      <h1
+        lang={isChinese ? "zh-CN" : undefined}
+        className="mt-5 font-heading text-5xl font-semibold leading-[1.08] tracking-tight md:text-6xl"
+      >
         {post.title}
       </h1>
 
-      <div className="article-body mt-12">
+      <div lang={isChinese ? "zh-CN" : undefined} className="article-body mt-12">
         {isHtml ? (
           <div dangerouslySetInnerHTML={{ __html: html }} />
         ) : (

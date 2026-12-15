@@ -4,9 +4,11 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { SITE_NAME, SITE_DESCRIPTION, SITE_URL } from "@/lib/constants";
 import "./globals.css";
+import "@fontsource-variable/noto-serif-sc";
 
-// Fonts are self-hosted from src/app/fonts/ (see scripts/fetch-fonts.mjs) so the
-// build has NO Google Fonts dependency — works offline and behind the GFW.
+// Fonts are self-hosted: Latin from src/app/fonts/ (see scripts/fetch-fonts.mjs),
+// CJK from the Fontsource Noto Serif SC package imported above. The build has
+// NO Google Fonts fetch — works offline and behind the GFW.
 
 // Display serif for headings (matches the original "Cormorant Garamond").
 const cormorant = localFont({

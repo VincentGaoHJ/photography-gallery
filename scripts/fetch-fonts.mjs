@@ -1,5 +1,7 @@
 // One-time: download the woff2 files for our fonts into src/app/fonts/ so the
 // build self-hosts them (no Google Fonts fetch at build — works offline / in CN).
+// The CJK serif (Noto Serif SC) comes from the self-hosted Fontsource package
+// imported in src/app/layout.tsx, not from this script.
 // Run: node scripts/fetch-fonts.mjs
 
 import fs from "node:fs";

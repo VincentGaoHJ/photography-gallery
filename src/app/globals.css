@@ -3,11 +3,15 @@
 @plugin "@tailwindcss/typography";
 
 @theme inline {
-  /* Fonts (loaded in layout.tsx via next/font) */
-  --font-heading: var(--font-cormorant);
-  --font-body: var(--font-eb-garamond);
-  --font-sans: var(--font-poppins);
-  --font-serif: var(--font-cormorant);
+  /* Fonts (Latin via next/font, CJK via Fontsource in layout.tsx) */
+  --font-heading: var(--font-cormorant), "Noto Serif SC Variable", "Noto Serif SC",
+    "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-body: var(--font-eb-garamond), "Noto Serif SC Variable", "Noto Serif SC",
+    "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-sans: var(--font-poppins), "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+  --font-serif: var(--font-cormorant), "Noto Serif SC Variable", "Noto Serif SC",
+    "Songti SC", "STSong", "SimSun", serif;
 
   /* Palette extracted from the original site's compiled CSS */
   --color-background: #e1e0da; /* warm light grey — the site background */
@@ -75,6 +79,7 @@
 .article-body {
   font-family: var(--font-body);
   color: var(--color-foreground);
+  font-variant-numeric: lining-nums;
 }
 .article-body p {
   margin: 1.3em 0;
@@ -91,7 +96,11 @@
   margin: 1.9em 0 0.5em;
 }
 .article-body h2 { font-size: 2.2rem; }
-.article-body h3 { font-size: 2rem; }
+.article-body h3 {
+  font-size: 2rem;
+  /* Chinese-first on the day/route headings, so "12月3日" is one typeface. */
+  font-family: "Noto Serif SC Variable", var(--font-heading);
+}
 .article-body h4 { font-size: 1.5rem; }
 .article-body strong { font-weight: 600; }
 .article-body em { font-style: italic; }
