@@ -10,6 +10,31 @@ draft: false
 
 <p>这段路不长，却把湖、寺庙、沙丘和雪山都放在了一起。冬天的西藏不热闹，它把很多东西还给了风景本身。</p>
 
+<h3 style="text-align:center">路线与路程</h3>
+<p style="text-align:right"><strong>“从拉萨出发，沿喜马拉雅北麓画一个圈”</strong></p>
+<p>把九天的移动连起来，是一个从拉萨向西、再沿318折回的大环线。全程约2,250公里，纯车程约35小时；下面的数字只算城市之间的驾驶，不含停留、绕行和市内交通。</p>
+<figure class="post-map post-route-map">
+  <iframe src="/maps/tibet-2026.html" title="西藏行纪路线地图" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>彩色路线与下方行程表对应；虚线为12月9日返回拉萨。拖动、缩放地图，点击路线或地点可以查看每天的行程。底图 © OpenStreetMap contributors，路线由 OSRM 估算。<a href="/maps/tibet-2026.html" target="_blank" rel="noreferrer">单独打开地图</a></figcaption>
+</figure>
+<div class="route-table-wrap">
+  <table class="route-table">
+    <thead>
+      <tr><th>日期</th><th>路线</th><th>路程</th><th>纯车程</th></tr>
+    </thead>
+    <tbody>
+      <tr style="--route-color:#34536f"><td><span class="route-swatch"></span>12.4</td><td>拉萨 → 普莫雍错 → 江孜</td><td>约 338 km</td><td>约 4.6 h</td></tr>
+      <tr style="--route-color:#4d7a7a"><td><span class="route-swatch"></span>12.5</td><td>江孜 → 冲巴雍错 → 多庆措 → 真桑寺 → 岗巴</td><td>约 283 km</td><td>约 5.1 h</td></tr>
+      <tr style="--route-color:#a97c45"><td><span class="route-swatch"></span>12.6</td><td>岗巴 → 奇林峡 → 定结 → 西林/十万沙丘 → 定结</td><td>约 285 km</td><td>约 5.2 h</td></tr>
+      <tr style="--route-color:#8a5a6b"><td><span class="route-swatch"></span>12.7</td><td>定结 → 宗措/阿玛直米 → 娘宗玛觉 → 岗嘎</td><td>约 398 km</td><td>约 6.5 h</td></tr>
+      <tr style="--route-color:#5f7a52"><td><span class="route-swatch"></span>12.8</td><td>岗嘎 → 佩枯错/希夏邦马 → 扎西宗</td><td>约 396 km</td><td>约 6.7 h</td></tr>
+      <tr style="--route-color:#6b6f96"><td><span class="route-swatch"></span>12.9</td><td>扎西宗 → 加乌拉山口 → 拉萨</td><td>约 546 km</td><td>约 6.5 h</td></tr>
+      <tr class="total"><td colspan="2">合计（12.4–12.9）</td><td>约 2,250 km</td><td>约 35 h</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="route-note">路程与纯车程由 OSRM 按当时道路估算，实际会受路况、天气、停留和临时绕行影响。12.2–12.3 在拉萨市内，12.10 前往机场，未计入上表。</p>
+
 <h3 style="text-align:center">12月2日：拉萨，休整</h3>
 <p style="text-align:right"><strong>“抵达，适应，什么也不做”</strong></p>
 <p>到拉萨的第一天，什么也不安排。海拔3650米，身体需要一点时间认识这个高度。我把行李放下，在住处附近慢慢走了一圈，让呼吸和脚步都慢下来。冬日的拉萨天黑得早，街上的行人不多，远处的布达拉宫在暮色里只剩一个沉静的轮廓。旅行从停下来开始，这大概是高原教给我的第一件事。</p>
