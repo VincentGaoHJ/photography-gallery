@@ -235,12 +235,34 @@
   line-height: 1.7;
   color: var(--color-muted);
 }
+
+/* Compact daily metadata strip: weather, drive, road, stay, key times */
+.article-body .day-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.15rem 1.2rem;
+  margin: 1.2em 0 1.6em;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+  text-align: right;
+}
+.article-body .day-meta span {
+  display: inline-block;
+  max-width: 100%;
+}
+
 @media (max-width: 640px) {
   .article-body figure.post-route-map iframe {
     height: 360px;
   }
   .article-body table.route-table {
     font-size: 0.85rem;
+  }
+  .article-body .day-meta {
+    gap: 0.1rem 0.8rem;
+    font-size: 0.84rem;
   }
 }
 .article-body hr {
