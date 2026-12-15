@@ -12,7 +12,7 @@ draft: false
 
 <h3 style="text-align:center">路线与路程</h3>
 <p style="text-align:right"><strong>“从拉萨出发，沿喜马拉雅北麓画一个圈”</strong></p>
-<p>把九天的移动连起来，是一个从拉萨向西、再沿318折回的大环线。全程约2,250公里，纯车程约35小时；下面的数字只算城市之间的驾驶，不含停留、绕行和市内交通。</p>
+<p>把九天的移动连起来，是一个从拉萨向西、再沿318折回的大环线。全程约2,260公里，纯车程约35小时；下面的数字只算城市之间的驾驶，不含停留、绕行和市内交通。</p>
 <figure class="post-map post-route-map">
   <iframe src="/maps/tibet-2026.html" title="西藏行纪路线地图" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
   <figcaption>彩色路线按 Day 3–8 标注；虚线为 Day 8（12.9）返回拉萨。Day 1–2 在拉萨市内，Day 9 前往机场，每天各有路线图。拖动、缩放地图，点击路线或地点可以查看行程。底图 © OpenStreetMap contributors，路线由 OSRM 估算。<a href="/maps/tibet-2026.html" target="_blank" rel="noreferrer">单独打开地图</a></figcaption>
@@ -28,8 +28,8 @@ draft: false
       <tr style="--route-color:#a97c45"><td><span class="route-swatch"></span>Day 5 · 12.6</td><td>岗巴 → 奇林峡 → 定结 → 西林/十万沙丘 → 定结</td><td>约 285 km</td><td>约 5.2 h</td></tr>
       <tr style="--route-color:#8a5a6b"><td><span class="route-swatch"></span>Day 6 · 12.7</td><td>定结 → 宗措/阿玛直米 → 娘宗玛觉 → 岗嘎</td><td>约 398 km</td><td>约 6.5 h</td></tr>
       <tr style="--route-color:#5f7a52"><td><span class="route-swatch"></span>Day 7 · 12.8</td><td>岗嘎 → 佩枯错/希夏邦马 → 扎西宗</td><td>约 396 km</td><td>约 6.7 h</td></tr>
-      <tr style="--route-color:#6b6f96"><td><span class="route-swatch"></span>Day 8 · 12.9</td><td>扎西宗 → 加乌拉山口 → 拉萨</td><td>约 546 km</td><td>约 6.5 h</td></tr>
-      <tr class="total"><td colspan="2">合计（12.4–12.9）</td><td>约 2,250 km</td><td>约 35 h</td></tr>
+      <tr style="--route-color:#6b6f96"><td><span class="route-swatch"></span>Day 8 · 12.9</td><td>扎西宗 → 加乌拉山口 → 日喀则 → 热拉雍仲林寺 → 拉萨</td><td>约 560 km</td><td>约 6.9 h</td></tr>
+      <tr class="total"><td colspan="2">合计（12.4–12.9）</td><td>约 2,260 km</td><td>约 35 h</td></tr>
     </tbody>
   </table>
 </div>
@@ -193,24 +193,26 @@ draft: false
 
 <p>午后原路返回，过定日，向南进入珠峰保护区，到扎西宗乡。扎西宗海拔约4200米，是进入珠峰景区后的主要落脚点。傍晚到的时候，峡谷里的风已经冷了，街上人不多。住在这里，是为了第二天清晨去加乌拉山口。</p>
 
-<h3 style="text-align:center">12月9日：加乌拉山口的日出，回到拉萨</h3>
+<h3 style="text-align:center">12月9日：加乌拉山口的日出，热拉雍仲林寺，回到拉萨</h3>
 <p style="text-align:right"><strong>“五座8000米雪山，然后是一整天的路”</strong></p>
 <div class="day-meta">
   <span>🌞 参考天气：加乌拉山口 -13～-1°C，多云；拉萨 -4～8°C，阴</span>
-  <span>🚗 约 546 km · 6.5 h · 最高 5210 m</span>
+  <span>🚗 约 560 km · 6.9 h · 最高 5210 m</span>
   <span>🛣 珠峰路 108 道拐 + 318</span>
   <span>🌅 08:52 加乌拉山口日出</span>
   <span>🛏 拉萨庄园 · ¥940</span>
 </div>
 
 <figure class="post-map post-day-map">
-  <iframe src="/maps/tibet-2026.html?day=8" title="Day 8 路线图：扎西宗—加乌拉山口—日喀则—拉萨" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <figcaption>沿途：扎西宗 → 加乌拉山口 → 日喀则 → 拉萨</figcaption>
+  <iframe src="/maps/tibet-2026.html?day=8" title="Day 8 路线图：扎西宗—加乌拉山口—日喀则—热拉雍仲林寺—拉萨" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <figcaption>沿途：扎西宗 → 加乌拉山口 → 日喀则 → 热拉雍仲林寺 → 拉萨</figcaption>
 </figure>
 
 <p>天不亮从扎西宗出发，沿着珠峰路盘上加乌拉山口。山口海拔约5210米，有著名的108道拐。太阳出来以前，喜马拉雅还是一片沉默的影子；天亮之后，珠峰、洛子峰、马卡鲁、卓奥友、希夏邦马五座8000米级雪山一座接一座被点亮。玛尼堆和经幡在风里响，人的声音退到很远的地方。</p>
 
-<p>日出之后下到定日，沿318经过拉孜、日喀则，返回拉萨。这一天大部分时间都在车上，窗外的山一座座退后。从加乌拉山口到拉萨差不多600公里，天黑后才到。路很长，但心里还留着早上的那座山。</p>
+<p>日出之后下到定日，沿318经过拉孜、日喀则。过了日喀则，在大竹卡一带过江，去南木林县奴玛乡的热拉雍仲林寺。寺在玉拉杰桑山脚下，海拔约3800米，是苯教最重要的寺院之一；从318拐进去不过几公里，院子里却很安静。看完寺庙，重新回到318，继续往东。</p>
+
+<p>这一天大部分时间都在车上，窗外的山一座座退后。从扎西宗到拉萨约560公里，天黑后才到。路很长，但心里还留着早上的那座山，也留着江边那座安静的寺。</p>
 
 <h3 style="text-align:center">12月10日：拉萨—回家</h3>
 <p style="text-align:right"><strong>“把山留在身后”</strong></p>
