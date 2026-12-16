@@ -260,6 +260,20 @@
 .article-body table.route-table.trip-table td {
   font-family: var(--font-body);
 }
+.article-body table.route-table .route-theme {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--color-foreground);
+}
+.article-body table.route-table .route-detail {
+  display: block;
+  margin-top: 0.18rem;
+  font-size: 0.72rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
 .article-body table.route-table tr.total td {
   border-bottom: 0;
   padding-top: 1rem;

@@ -26,15 +26,15 @@ draft: false
       <tr><th>日期</th><th>路线</th><th>路程</th><th>纯车程</th><th>住宿</th></tr>
     </thead>
     <tbody>
-      <tr style="--route-color:#7c6f5a"><td><span class="route-swatch"></span>Day 1 · 12.2</td><td>拉萨，休整</td><td>—</td><td>—</td><td>拉萨凡莲酒店 · ¥550</td></tr>
-      <tr style="--route-color:#4b5d73"><td><span class="route-swatch"></span>Day 2 · 12.3</td><td>拉萨凡莲酒店 → 布达拉宫 → 唐卡艺术博物馆 → 喀瓦坚藏毯 → 色拉寺 → 酒店</td><td>约 49 km</td><td>约 1.0 h</td><td>拉萨凡莲酒店 · ¥550</td></tr>
-      <tr style="--route-color:#34536f"><td><span class="route-swatch"></span>Day 3 · 12.4</td><td>拉萨 → 普莫雍错 → 江孜 → 康马</td><td>约 387 km</td><td>约 5.2 h</td><td>康马央帕石庄园酒店 · ¥260</td></tr>
-      <tr style="--route-color:#4d7a7a"><td><span class="route-swatch"></span>Day 4 · 12.5</td><td>康马 → 冲巴雍错 → 多庆措 → 真桑寺 → 岗巴</td><td>约 235 km</td><td>约 4.5 h</td><td>岗巴县君悦豪庭 · ¥200</td></tr>
-      <tr style="--route-color:#a97c45"><td><span class="route-swatch"></span>Day 5 · 12.6</td><td>岗巴 → 奇林峡 → 定结 → 西林/十万沙丘 → 定结</td><td>约 285 km</td><td>约 5.2 h</td><td>定结县含舍美素国际酒店 · ¥240</td></tr>
-      <tr style="--route-color:#8a5a6b"><td><span class="route-swatch"></span>Day 6 · 12.7</td><td>定结 → 宗措/阿玛直米 → 娘宗玛觉 → 岗嘎</td><td>约 398 km</td><td>约 6.5 h</td><td>岗嘎镇望山酒店 · ¥320</td></tr>
-      <tr style="--route-color:#5f7a52"><td><span class="route-swatch"></span>Day 7 · 12.8</td><td>岗嘎 → 希峰观景台 → 拉普村 → 扎西宗</td><td>约 334 km</td><td>约 4.7 h</td><td>珠峰云左星光酒店 · ¥260</td></tr>
-      <tr style="--route-color:#6b6f96"><td><span class="route-swatch"></span>Day 8 · 12.9</td><td>扎西宗 → 加乌拉山口 → 日喀则 → 热拉雍仲林寺 → 拉萨</td><td>约 563 km</td><td>约 6.9 h</td><td>阿若康巴·拉萨庄园 · ¥940</td></tr>
-      <tr style="--route-color:#8a7a61"><td><span class="route-swatch"></span>Day 9 · 12.10</td><td>拉萨 → 贡嘎机场</td><td>约 59 km</td><td>约 0.7 h</td><td>—（返程）</td></tr>
+      <tr style="--route-color:#7c6f5a"><td><span class="route-swatch"></span>Day 1 · 12.2</td><td><span class="route-theme">抵达拉萨</span><span class="route-detail">拉萨，休整</span></td><td>—</td><td>—</td><td>拉萨凡莲酒店 · ¥550</td></tr>
+      <tr style="--route-color:#4b5d73"><td><span class="route-swatch"></span>Day 2 · 12.3</td><td><span class="route-theme">燃灯节</span><span class="route-detail">拉萨凡莲酒店 → 布达拉宫 → 唐卡艺术博物馆 → 喀瓦坚藏毯 → 色拉寺 → 酒店</span></td><td>约 49 km</td><td>约 1.0 h</td><td>拉萨凡莲酒店 · ¥550</td></tr>
+      <tr style="--route-color:#34536f"><td><span class="route-swatch"></span>Day 3 · 12.4</td><td><span class="route-theme">圣湖与佛塔</span><span class="route-detail">拉萨 → 普莫雍错 → 江孜 → 康马</span></td><td>约 387 km</td><td>约 5.2 h</td><td>康马央帕石庄园酒店 · ¥260</td></tr>
+      <tr style="--route-color:#4d7a7a"><td><span class="route-swatch"></span>Day 4 · 12.5</td><td><span class="route-theme">一措再措</span><span class="route-detail">康马 → 冲巴雍错 → 多庆措 → 真桑寺 → 岗巴</span></td><td>约 235 km</td><td>约 4.5 h</td><td>岗巴县君悦豪庭 · ¥200</td></tr>
+      <tr style="--route-color:#a97c45"><td><span class="route-swatch"></span>Day 5 · 12.6</td><td><span class="route-theme">干城章嘉</span><span class="route-detail">岗巴 → 奇林峡 → 定结 → 西林/十万沙丘 → 定结</span></td><td>约 285 km</td><td>约 5.2 h</td><td>定结县含舍美素国际酒店 · ¥240</td></tr>
+      <tr style="--route-color:#8a5a6b"><td><span class="route-swatch"></span>Day 6 · 12.7</td><td><span class="route-theme">阿玛直米</span><span class="route-detail">定结 → 宗措/阿玛直米 → 娘宗玛觉 → 岗嘎</span></td><td>约 398 km</td><td>约 6.5 h</td><td>岗嘎镇望山酒店 · ¥320</td></tr>
+      <tr style="--route-color:#5f7a52"><td><span class="route-swatch"></span>Day 7 · 12.8</td><td><span class="route-theme">两个方向</span><span class="route-detail">岗嘎 → 希峰观景台 → 拉普村 → 扎西宗</span></td><td>约 334 km</td><td>约 4.7 h</td><td>珠峰云左星光酒店 · ¥260</td></tr>
+      <tr style="--route-color:#6b6f96"><td><span class="route-swatch"></span>Day 8 · 12.9</td><td><span class="route-theme">加乌拉日出</span><span class="route-detail">扎西宗 → 加乌拉山口 → 日喀则 → 热拉雍仲林寺 → 拉萨</span></td><td>约 563 km</td><td>约 6.9 h</td><td>阿若康巴·拉萨庄园 · ¥940</td></tr>
+      <tr style="--route-color:#8a7a61"><td><span class="route-swatch"></span>Day 9 · 12.10</td><td><span class="route-theme">回家</span><span class="route-detail">拉萨 → 贡嘎机场</span></td><td>约 59 km</td><td>约 0.7 h</td><td>—（返程）</td></tr>
       <tr class="total"><td>合计</td><td>Day 1–Day 9</td><td>约 2,310 km</td><td>约 34.7 h</td><td>住宿 ¥3,320</td></tr>
     </tbody>
   </table>
