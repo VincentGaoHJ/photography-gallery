@@ -286,6 +286,15 @@
   line-height: 1.7;
   color: var(--color-muted);
 }
+.article-body p.epigraph {
+  margin: 0.9em 0 1.3em;
+  font-size: 0.96rem;
+  line-height: 1.85;
+  color: var(--color-muted);
+}
+.article-body p.epigraph strong {
+  font-weight: 500;
+}
 
 /* Compact daily metadata strip: weather, drive, road, stay, key times */
 .article-body .day-meta {
