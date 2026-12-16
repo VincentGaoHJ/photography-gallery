@@ -250,7 +250,7 @@
 }
 .article-body table.route-table.trip-table td:nth-child(5) {
   padding-left: 1rem;
-  font-family: var(--font-sans);
+  font-family: var(--font-body);
   font-size: 0.72rem;
   line-height: 1.55;
   color: var(--color-foreground);
