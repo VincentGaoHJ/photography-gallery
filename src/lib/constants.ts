@@ -1,7 +1,8 @@
 export const SITE_NAME = "Haojun(Vincent) Gao";
 export const SITE_DESCRIPTION =
   "Photography by Haojun (Vincent) Gao — landscapes and journeys from Tibet, Beijing, the Hengduan Mountains, and beyond.";
-export const SITE_URL = "https://gaohaojun.com";
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://gallery.vincentgaohj.com";
 
 // Tagline shown on the About page / hero.
 export const SITE_TAGLINE = "A Restless Soul Wanders the World.";
